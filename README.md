@@ -25,3 +25,5 @@ This project demonstrates how to bridge the Model Context Protocol (MCP) with Go
 - [.NET SDK 9.0](https://dotnet.microsoft.com/download) or later
 - A valid [Google Gemini API key](https://aistudio.google.com/apikey)
 - A running MCP server 
+- Google GenAI SDK (https://github.com/googleapis/dotnet-genai)
+- .NET MCP SDK (https://github.com/stephentoub/mcp)
